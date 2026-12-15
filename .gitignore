@@ -1,0 +1,13 @@
+# Ignore SAS binary datasets and catalogs
+*.sas7bdat
+*.sas7bcat
+*.ssd01
+*.ssd04
+
+# Ignore SAS logs and output listings
+*.log
+*.lst
+
+# Ignore OS system files
+.DS_Store
+Thumbs.db
